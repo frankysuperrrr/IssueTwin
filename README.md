@@ -1,5 +1,11 @@
 # IssueTwin
+## Live Demo
 
+[Launch IssueTwin](https://issuetwin-wea4qycamzbzpqegxzj3tl.streamlit.app)
+
+Try duplicate issue detection, semantic search,
+hybrid ranking, and AI-assisted troubleshooting
+directly in your browser.
 **Duplicate issue detection and troubleshooting for VS Code**
 
 Describe a problem in your own words. IssueTwin ranks potentially related reports in [microsoft/vscode](https://github.com/microsoft/vscode/issues) and surfaces passages where someone described the symptom, suggested a workaround or reported a fix. Each passage links to its source so you can check whether the same steps and software version apply.
