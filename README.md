@@ -1,8 +1,7 @@
 # IssueTwin
 ## Live Demo
 
-[Launch IssueTwin](https://issuetwin-wea4qycamzbzpqegxzj3tl.streamlit.app)
-
+[Launch IssueTwin](https://issuetwin-wea4qycamzbzpqe9xzj3tl.streamlit.app/)
 Try duplicate issue detection, semantic search,
 hybrid ranking, and AI-assisted troubleshooting
 directly in your browser.
