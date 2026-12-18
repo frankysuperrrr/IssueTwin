@@ -1,0 +1,31 @@
+number,title
+101,Reconnecting after offline payment creates two identical expenses
+102,Trip invite link opens a blank page on Android
+103,PDF receipt export crashes when a name contains emoji
+104,Trip total ignores expenses entered in a different currency
+105,Reset password email never arrives
+106,Removing a member changes historical expense shares
+107,App signs me out whenever I reopen it
+108,Receipt photo is rotated sideways after upload
+109,Expense date moves back one day across time zones
+110,Deleted trips return after refreshing the dashboard
+111,Equal split of 100 rupees among three people loses one paisa
+112,Tapping Save twice creates a duplicate trip
+113,CSV export drops the last row
+114,Settled balance remains red until the app restarts
+115,Dark mode makes the expense amount invisible
+116,Member search fails with uppercase letters
+117,Changing the payer does not update outstanding debt
+118,Joining with an expired invite shows no error
+119,Long trip names overlap the edit button
+120,Uploading a large receipt freezes the screen
+121,Wrong currency symbol on the monthly chart
+122,Custom percentage splits reset when editing a note
+123,Archived trip appears in active trip search
+124,Payment reminder sent to the person who already paid
+125,Back button discards an unsaved expense without warning
+126,CSV export breaks names containing commas
+127,Sorting expenses by amount treats numbers as strings
+128,Dashboard shows the previous user's trips after account switch
+129,Login page loops after Google account selection
+130,Payment entered offline disappears when connection returns
